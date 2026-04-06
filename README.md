@@ -60,6 +60,11 @@ A curated list of useful tools for developers with links and short use-cases.
   - Used to connect AI agents with external tools, APIs, databases, and systems in a standardized way
   - AI Agent → MCP → Tool (Email / slack / Github / Browser / API)
   - Examplple -> User says: "Check my GitHub issues", Flow -> AI understands intent - Uses MCP tool - Calls GitHub server - Returns result
+ 
+- **LM Studio**
+  - Used to run large language models (LLMs) locally on your computer, enabling private, offline AI usage and allowing developers to build AI apps without relying on cloud APIs  
+  - https://lmstudio.ai/  
+  - https://github.com/lmstudio-ai
 
 ---
 
