@@ -90,3 +90,6 @@ Want to add a tool? Open a PR with:
 - Claude Code SDK for Claude models for AI Agents in testing phase
 - AI Agents - Self Learning loop + Error reduction per iteration + Short Term / Long Term Memory + Notebook for LLM + Openrouter for LLM Gateway ( Anthropic - - SDK for their model + OpenAI SDK for other models ) + Inter Agent Communication
 - Channels - Slack + Telegram
+
+## Things need to check.
+- https://resources.leadgenman.com/ClaudeFolderSetup?fbclid=PAT01DUARGGGRleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadsv7WE0tve1CXehDWPPfx4vu06O-DvidwKdcD18bhSmeRjEBYVbfTHKYr85Q_aem_v7a0JAI8t8bsMbvROgGDpA
