@@ -92,4 +92,5 @@ Want to add a tool? Open a PR with:
 - Channels - Slack + Telegram
 
 ## Things need to check.
+About Claude code setup
 - https://resources.leadgenman.com/ClaudeFolderSetup?fbclid=PAT01DUARGGGRleHRuA2FlbQIxMABzcnRjBmFwcF9pZA81NjcwNjczNDMzNTI0MjcAAadsv7WE0tve1CXehDWPPfx4vu06O-DvidwKdcD18bhSmeRjEBYVbfTHKYr85Q_aem_v7a0JAI8t8bsMbvROgGDpA
