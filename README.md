@@ -70,6 +70,11 @@ A curated list of useful tools for developers with links and short use-cases.
   - Used to automate broswer by instruction example -   `Go to this webiste and login using this credential`  
   - https://cloud.browser-use.com/  
   - https://github.com/browser-use/browser-use
+ 
+- **Browser use**
+  - It is browser that focused to perform like human is operating so catcha would not come and if come can solve it.  
+  - https://cloakbrowser.dev/  
+  - https://github.com/CloakHQ/cloakbrowser
 
 ---
 
