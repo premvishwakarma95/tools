@@ -66,6 +66,11 @@ A curated list of useful tools for developers with links and short use-cases.
   - https://lmstudio.ai/  
   - https://github.com/lmstudio-ai
 
+- **Browser use**
+  - Used to automate broswer by instruction example -   `Go to this webiste and login using this credential`  
+  - https://cloud.browser-use.com/  
+  - https://github.com/browser-use/browser-use
+
 ---
 
 ## 💡 Contribute
