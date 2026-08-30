@@ -76,6 +76,12 @@ A curated list of useful tools for developers with links and short use-cases.
   - https://cloakbrowser.dev/  
   - https://github.com/CloakHQ/cloakbrowser
 
+- **Agent QA**
+  - Used to run natural-language regression tests against web and mobile apps through a CLI or MCP, with execution evidence available for review.
+  - Source-available under FSL-1.1-ALv2; each release converts to Apache-2.0 after two years.
+  - Official link: https://github.com/vostride/agent-qa
+  - GitHub repo: https://github.com/vostride/agent-qa
+
 ---
 
 ## 💡 Contribute
